@@ -38,8 +38,13 @@ editorial palette with serif headlines and a smooth, gesture-friendly layout.
 
 ```bash
 flutter pub get
-flutter run
+flutter run --dart-define=NEWS_API_KEY=your_newsapi_key
 ```
+
+The live news request (`lib/Models/Repository/get_new_repo.dart`) uses a
+[NewsAPI](https://newsapi.org/) key that is not stored in the source. Pass it
+with `--dart-define=NEWS_API_KEY=...`; without it the screens still work on the
+bundled mock data, and the live feed stays empty.
 
 Run the checks with:
 
