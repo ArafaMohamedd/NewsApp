@@ -3,6 +3,14 @@
 A clean, modern news reading experience built with Flutter. Newsly pairs a warm
 editorial palette with serif headlines and a smooth, gesture-friendly layout.
 
+## Screenshots
+
+|  |  |  |
+|:--:|:--:|:--:|
+| <img src="screenshots/01_home.png" width="200" alt="Home"><br>**Home** | <img src="screenshots/02_explore.png" width="200" alt="Explore"><br>**Explore** | <img src="screenshots/03_saved.png" width="200" alt="Saved"><br>**Saved** |
+| <img src="screenshots/04_profile.png" width="200" alt="Profile"><br>**Profile** | <img src="screenshots/05_stories.png" width="200" alt="Stories"><br>**Stories** | <img src="screenshots/06_article.png" width="200" alt="Article"><br>**Article** |
+| <img src="screenshots/07_hot_updates.png" width="200" alt="Hot updates"><br>**Hot updates** |
+
 ## Screens
 
 - **Home** — greeting header, featured story carousel, category filters, top
